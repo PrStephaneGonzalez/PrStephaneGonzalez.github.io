@@ -1,6 +1,6 @@
 ---
 title: "Books"
-description-meta: "Books by Stéphane Gonzalez: Decision-Making and Political Engineering; Coalitions et jeux coopératifs (in progress); Logic and Sets (lecture notes)."
+description-meta: "Books by Stéphane Gonzalez: Decision-Making and Political Engineering; Coalition (in progress); Logic and Sets (lecture notes)."
 ---
 
 Two book projects in progress, and an earlier set of lecture notes. Select a cover or title to explore the book and access its available chapters.
@@ -26,17 +26,13 @@ Two book projects in progress, and an earlier set of lecture notes. Select a cov
 :::
 
 ::: {.sg-book-card}
-<a class="sg-book-cover sg-book-cover--coalitions" href="book-coalitions.html" aria-label="Consulter Coalitions et jeux coopératifs">
-  <span class="sg-book-cover-kicker">THÉORIE DES JEUX</span>
-  <span class="sg-book-cover-title">Coalitions<br>et jeux<br>coopératifs</span>
-  <span class="sg-book-cover-rule"></span>
-  <span class="sg-book-cover-subtitle">Du cœur aux fonctions d’effectivité</span>
-  <span class="sg-book-cover-author">Stéphane Gonzalez</span>
+<a class="sg-book-cover sg-book-cover--coalitions" href="book-coalitions.html" aria-label="Consulter Coalition" style="padding:0;aspect-ratio:auto;overflow:hidden;background:#1c2b4a;">
+  <img src="assets/books/coalition-cover.png" alt="Couverture de Coalition, par Stéphane Gonzalez" style="display:block;width:100%;height:auto;">
 </a>
 
 <div class="sg-book-card-body">
   <p class="sg-book-status">Livre en cours de rédaction · Français</p>
-  <h2><a href="book-coalitions.html">Coalitions et jeux coopératifs</a></h2>
+  <h2><a href="book-coalitions.html">Coalition</a></h2>
   <p class="sg-book-tagline"><em>Du cœur aux fonctions d'effectivité</em></p>
   <p>Une introduction aux coalitions et aux jeux coopératifs, à partir d'exemples économiques et de résultats fondamentaux. Le texte développe les définitions, les démonstrations et les applications, en prolongement du cours de master.</p>
   <p><a class="sg-book-action" href="book-coalitions.html">Consulter le livre et les chapitres →</a></p>
