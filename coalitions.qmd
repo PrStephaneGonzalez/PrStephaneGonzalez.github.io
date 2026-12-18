@@ -8,6 +8,6 @@ title: "Coalitions in Cooperative and Non-Cooperative Game Theory"
 
 ## Course material
 
-- [Coalition — book manuscript (PDF, 77 pages, in French)](assets/books/coalition-fr.pdf)
+- [Coalition — book manuscript (PDF, 79 pages, in French)](assets/books/coalition-fr.pdf)
 
 The notes are part of a [book in progress](book-coalitions.qmd) based on this course. Chapter 1 covers transferable-utility games, the core, the Bondareva–Shapley theorem, market games, the Coase theorem, assignment games, convex games, minimum cost spanning tree games and the polluted lake. Chapter 2 covers the Shapley value and its extensions. Further chapters will be added progressively, together with slides and bibliographic references.
