@@ -58,6 +58,10 @@ format:
 ---
 
 ::: {.sg-notice}
+**[II France–Spain Meeting on Microeconomic Theory](https://france-spain-micro-2027.github.io/)** · Saint-Étienne, May 27–28, 2027
+:::
+
+::: {.sg-notice}
 **Co-organizer of the 19th Meeting of the Society for Social Choice and Welfare (SSCW 2028)** · Lyon, June–July 2028 · [Conference website](https://www.gate.cnrs.fr/condorcet/)
 :::
 
