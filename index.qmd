@@ -58,7 +58,7 @@ format:
 ---
 
 ::: {.sg-notice}
-**[II France–Spain Meeting on Microeconomic Theory](https://france-spain-micro-2027.github.io/)** · Saint-Étienne, May 27–28, 2027
+**Co-organizer of the II France–Spain Meeting on Microeconomic Theory** · Saint-Étienne, May 27–28, 2027 · [Workshop website](https://france-spain-micro-2027.github.io/)
 :::
 
 ::: {.sg-notice}
