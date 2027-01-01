@@ -1,6 +1,9 @@
 ---
 title: "Logic and Sets"
 description-meta: "Logic and Sets, lecture notes by Stéphane Gonzalez (Université Paris 1, 2014–2015; revised edition 2026): logic, sets, mappings, relations and orders, number systems, induction, liminf and limsup, cardinality."
+aliases:
+  - logic-and-set-theory.html
+  - teaching-logic-and-set.html
 ---
 
 [← All books](books.qmd){.sg-book-back}
