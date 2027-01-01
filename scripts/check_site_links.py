@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check the rendered Quarto site without contacting third-party services."""
 import argparse
+import json
 from html.parser import HTMLParser
 from pathlib import Path
 import re
@@ -118,6 +119,14 @@ def check_site(root):
                 check("sitemap.xml", BASE, url, "loc")
     except (OSError, ET.ParseError) as exc:
         errors.add(f"sitemap.xml: {exc}")
+
+    # Quarto requests this JSON from categorized pages at runtime.
+    try:
+        if not isinstance(json.loads((root / "listings.json").read_text(
+                encoding="utf-8")), list):
+            errors.add("listings.json: expected a JSON array")
+    except (OSError, ValueError) as exc:
+        errors.add(f"listings.json: {exc}")
 
     for relative in PROTECTED:
         check("protected URLs", BASE, relative, "required")

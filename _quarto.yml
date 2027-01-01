@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: _site
+  post-render: scripts/ensure_listing_manifest.py
 
 execute:
   enabled: false
