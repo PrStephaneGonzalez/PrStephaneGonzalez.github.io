@@ -121,12 +121,14 @@ def check_site(root):
 
     for relative in PROTECTED:
         check("protected URLs", BASE, relative, "required")
-    # Verify that both Quarto aliases really lead to the intended book.
+    # Check that both legacy pages redirect even without JavaScript.
     for alias in PROTECTED[:2]:
         path = root / alias
-        if path.is_file() and "book-logic-and-sets.html" not in path.read_text(
-                encoding="utf-8", errors="replace"):
-            errors.add(f"{alias}: missing redirect to book-logic-and-sets.html")
+        if path.is_file():
+            html = path.read_text(encoding="utf-8", errors="replace")
+            if ('http-equiv="refresh" content="0; url=/book-logic-and-sets.html"' not in html
+                    or 'rel="canonical" href="https://stephanegonzalez.eu/book-logic-and-sets.html"' not in html):
+                errors.add(f"{alias}: missing immediate HTML redirect or canonical target")
 
     for path in root.rglob("*.pdf"):
         with path.open("rb") as stream:

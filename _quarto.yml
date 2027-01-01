@@ -8,6 +8,8 @@ execute:
 resources:
   - assets/**
   - apps/**
+  - logic-and-set-theory.html
+  - teaching-logic-and-set.html
 
 website:
   title: "Stéphane Gonzalez"
