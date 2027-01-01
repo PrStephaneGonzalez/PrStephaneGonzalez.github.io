@@ -1,6 +1,7 @@
 project:
   type: website
   output-dir: _site
+  post-render: scripts/ensure_listing_manifest.py
 
 execute:
   enabled: false
@@ -8,6 +9,8 @@ execute:
 resources:
   - assets/**
   - apps/**
+  - logic-and-set-theory.html
+  - teaching-logic-and-set.html
 
 website:
   title: "Stéphane Gonzalez"

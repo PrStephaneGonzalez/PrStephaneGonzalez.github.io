@@ -24,9 +24,14 @@ jobs:
       - name: Render Quarto site
         run: quarto render
 
+      - name: Check rendered internal links, sitemap and legacy URLs
+        run: python3 scripts/check_site_links.py _site
+
       - name: Publish to GitHub Pages
+        if: github.ref == 'refs/heads/main'
         uses: quarto-dev/quarto-actions/publish@v2
         with:
           target: gh-pages
+          render: false
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

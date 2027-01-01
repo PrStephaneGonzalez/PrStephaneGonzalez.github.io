@@ -1,0 +1,21 @@
+---
+title: "Workshop in Economic Theory"
+pagetitle: "Workshop in Economic Theory — Saint-Étienne, September 8, 2026"
+description-meta: "Archive of the Workshop in Economic Theory held in Saint-Étienne on September 8, 2026: programme and conference website."
+---
+
+**Saint-Étienne · September 8, 2026**
+
+Room 202 · Michelet Building · Saint-Étienne
+
+This page records the programme of the workshop co-organized by Stéphane Gonzalez. For the conference information, visit the [dedicated workshop website](https://economic-theory-stetienne.github.io/).
+
+## Programme
+
+- **11:00 — Yukihiko Funaki** (Waseda University). *The Fair Aspiration Core: Equivalence with the Per-Capita Least Core and an Axiomatization*, with Yukio Koriyama, Stéphane Gonzalez and Satoshi Nakada.
+- **12:00 — Stéphane Gonzalez** (Université Jean Monnet · GATE Lyon Saint-Étienne). *Aggregation Processes in Collective Decision Making under Uncertainty*, with Le-Nhat-Linh Huynh.
+- **13:00 — Lunch.**
+- **14:00 — Yukio Koriyama** (École Polytechnique · CREST). *Sequential Pricing Mechanisms for Surplus Division*, with Yukihiko Funaki, Matías Núñez and Giacomo Rostagno.
+- **15:00 — Philippe Solal** (Université Jean Monnet · GATE Lyon Saint-Étienne). *A Model of Embedded Coalition Formation and the Shapley Values for Games with Externalities*, with Encarnación Algaba and Eric Rémila.
+
+[Scientific organization](scientific-organization.qmd)

@@ -1,0 +1,21 @@
+name: Check Quarto site
+
+on:
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  build-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+      - name: Render Quarto site
+        run: quarto render
+      - name: Check rendered internal links, sitemap and legacy URLs
+        run: python3 scripts/check_site_links.py _site
