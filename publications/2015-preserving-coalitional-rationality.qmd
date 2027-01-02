@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   When the core of a transferable utility game is empty, no division of the total payoff among individuals meets every coalition’s claim. The paper considers allocations that can reserve part of the payoff for groups. In the k-additive core, these groups have at most k members. Allowing pairs already ensures existence, but the resulting set is unbounded. The minimal negotiation set narrows the available allocations while preserving coalitional rationality. The framework also gives an interpretation of the extended core in terms of payments assigned to the grand coalition.
 citation:
+  id: gonzalez2015rationality
   type: "article-journal"
   issued: "2015"
   abstract-url: "https://stephanegonzalez.eu/publications/2015-preserving-coalitional-rationality.html"

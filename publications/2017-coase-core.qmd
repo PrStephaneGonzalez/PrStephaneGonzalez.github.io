@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   Un pollueur négocie avec deux personnes qui subissent un dommage. Dans quelles conditions peuvent-ils répartir les gains de façon qu’aucun groupe n’ait intérêt à renégocier séparément ? Le jeu coopératif associé permet d’étudier cette question en examinant la vacuité du cœur. La réponse dépend des droits attribués à chacun, de la responsabilité du pollueur et de la possibilité de transférer l’externalité. Des contre-exemples délimitent les cas où un accord stable est garanti. Lorsque l’externalité est non transférable, même une personne absente de la négociation peut en influencer l’issue.
 citation:
+  id: gonzalez2017coase
   type: "article-journal"
   issued: "2017"
   abstract-url: "https://stephanegonzalez.eu/publications/2017-coase-core.html"

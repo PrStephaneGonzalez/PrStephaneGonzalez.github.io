@@ -18,6 +18,7 @@ keywords:
 abstract: >-
   We provide the first axiomatic characterization of the knapsack choice rule—a budget allocation mechanism that selects a subset of items maximizing total value under a hard budget constraint. Our result embeds the knapsack choice rule within a broader class of Prioritize-and-Choose (P&C) mechanisms, which assign vectors of scores to items across ordered priority tiers and rank bundles by comparing their additive scores lexicographically, following this priority order. We characterize both the knapsack choice rule and the full class of P&C mechanisms using simple normative principles, offering a foundation for discrete allocation under budget constraints.
 citation:
+  id: ceron2025knapsack
   type: "manuscript"
   issued: "2025"
   abstract-url: "https://stephanegonzalez.eu/working-papers/knapsack-budget-allocation-rule.html"

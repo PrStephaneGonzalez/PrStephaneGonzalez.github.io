@@ -18,6 +18,7 @@ keywords:
 abstract: >-
   Suppose voters can approve as many options as they like. A proportional threshold method certifies each option whose approval share reaches a given cutoff. Several options may qualify, or none may do so. The paper asks which restrictions on collective decisions force this way of counting support. A consistency condition relates decisions across electorates and approval profiles. The proof uses the geometry of these profiles to characterize the entire family of proportional threshold methods, leaving the level of the cutoff open.
 citation:
+  id: cato2026thresholds
   type: "article-journal"
   issued: "2026"
   abstract-url: "https://stephanegonzalez.eu/publications/2026-proportional-threshold-methods.html"

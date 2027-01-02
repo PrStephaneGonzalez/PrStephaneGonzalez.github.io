@@ -20,6 +20,7 @@ keywords:
 abstract: >-
   Each member of a countably infinite population reports a signal. The rule may select a signal or remain silent. A coalition is decisive if agreement among its members suffices to secure their signal, whatever everyone else reports. Under unanimity and hybrid invariance, the decisive coalitions form a filter. Adding completeness and neutrality across signals yields an ultrafilter. For a finite set of possible signals, the paper also characterizes the corresponding agreement rules. Such a rule accepts a signal exactly when all members of some coalition in the specified filter or ultrafilter report it.
 citation:
+  id: cato2026filters
   type: "article-journal"
   issued: "2026"
   abstract-url: "https://stephanegonzalez.eu/working-papers/filters-abstract-aggregation.html"

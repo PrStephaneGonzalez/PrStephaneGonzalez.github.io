@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   When the worth of a coalition is a rate of production, a payoff vector leaves open how long each group needs to work. A multicoalitional solution pairs payoffs with a schedule of coalition activity. This makes it possible to examine the feasibility and stability of a production plan together. The paper relates two resulting core concepts to the aspiration core and the c-core. It also shows how to implement the corresponding allocations in a noncooperative setting.
 citation:
+  id: gonzalez2016multicoalitional
   type: "article-journal"
   issued: "2016"
   abstract-url: "https://stephanegonzalez.eu/publications/2016-multicoalitional-solutions.html"

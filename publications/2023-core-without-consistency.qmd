@@ -20,6 +20,7 @@ keywords:
 abstract: >-
   Can the core be characterized while keeping the player set fixed? The starting point is a unanimity game. Each member of its winning coalition must be able to receive the entire surplus in some allocation. On any cone of convex games containing all totally positive games, this requirement, together with efficiency, individual rationality, additivity and the null-player property, singles out the core. For balanced games it suffices to retain additivity on totally positive games and impose superadditivity elsewhere. A converse to superadditivity extends the characterization to arbitrary domains containing the totally positive games. None of these arguments requires a consistency axiom.
 citation:
+  id: beal2023core
   type: "article-journal"
   issued: "2023"
   abstract-url: "https://stephanegonzalez.eu/publications/2023-core-without-consistency.html"

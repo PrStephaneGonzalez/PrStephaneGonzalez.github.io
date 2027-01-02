@@ -18,6 +18,7 @@ keywords:
 abstract: >-
   A voter can approve a candidate, oppose the candidate or stay neutral. This third option raises a dilemma. One candidate elicits only neutral evaluations, while another attracts both supporters and opponents. Which candidate should the rule select? The paper identifies a broad family of voting rules satisfying common requirements and shows that the way a rule settles this dilemma determines its behaviour throughout the domain. This yields comparable axiomatic characterizations of four voting rules.
 citation:
+  id: gonzalez2019dilemma
   type: "article-journal"
   issued: "2019"
   abstract-url: "https://stephanegonzalez.eu/publications/2019-approval-disapproval.html"

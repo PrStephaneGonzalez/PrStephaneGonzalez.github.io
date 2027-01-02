@@ -18,6 +18,7 @@ keywords:
 abstract: >-
   One polluter can harm several people. The assignment of rights determines what each coalition can achieve by bargaining and therefore which payoffs survive coalitional objections. The core is guaranteed to be nonempty precisely when rights go to the polluter or to the victims collectively. A stronger objective requires a stable allocation that fully compensates the victims for the damage. No assignment of rights can guarantee that outcome while also denying each individual victim a veto over agreements among the other parties.
 citation:
+  id: gonzalez2019socialcost
   type: "article-journal"
   issued: "2019"
   abstract-url: "https://stephanegonzalez.eu/publications/2019-social-cost-problem.html"

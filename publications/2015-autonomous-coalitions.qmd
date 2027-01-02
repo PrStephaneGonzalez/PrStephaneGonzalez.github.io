@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   Players may partition into groups or divide their time across several coalitions. In the latter case the weights of a balanced collection describe how much time each coalition operates. Which collections maximize the total worth produced? The key is to identify autonomous coalitions. Every payoff vector in the d-core assigns such a group exactly its worth. The paper uses this property to characterize maximizing collections and to explain the role of these coalitions in efficient cooperation.
 citation:
+  id: gonzalez2015autonomous
   type: "article-journal"
   issued: "2015"
   abstract-url: "https://stephanegonzalez.eu/publications/2015-autonomous-coalitions.html"

@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   How can an institution distribute power without listing every coalition entitled to overturn the status quo? An objection function describes the challenges available in a society and determines which outcomes survive. The paper characterizes the set of stable outcomes, called Ω-equilibria, using surjectivity, monotonicity and attractivity. A separate condition, O-consistency, characterizes the social choice rules that an objections structure can implement. Applying both results to rights structures connects the design of institutions to the stability of their outcomes.
 citation:
+  id: lardon2025objections
   type: "article-journal"
   issued: "2025"
   abstract-url: "https://stephanegonzalez.eu/publications/2025-objections-structure.html"

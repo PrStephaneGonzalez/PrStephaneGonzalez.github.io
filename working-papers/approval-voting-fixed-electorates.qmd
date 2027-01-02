@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   Can one derive approval voting when both the voters and the candidates stay fixed? The paper leaves the format of a ballot open and avoids comparisons between electorates. A richness requirement allows every nonempty set of candidates to be selected at some unanimous profile. A second axiom requires the selection of candidates supported by all voters. Together with two forms of positive responsiveness adapted to this setting, these conditions characterize approval voting without an axiom of population consistency.
 citation:
+  id: berzi2026approval
   type: "manuscript"
   issued: "2026"
   abstract-url: "https://stephanegonzalez.eu/working-papers/approval-voting-fixed-electorates.html"

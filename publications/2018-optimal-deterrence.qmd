@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   How much would it cost to make cooperation unattractive? In a transferable utility game, the contraction core measures the robustness of cooperation in monetary terms. An application to oligopoly asks what fine a competition authority should impose to dismantle a cartel. For balanced games, nonemptiness and individual rationality, together with a superadditivity requirement and a weak form of consistency, characterize the contraction core.
 citation:
+  id: gonzalez2018deterrence
   type: "article-journal"
   issued: "2018"
   abstract-url: "https://stephanegonzalez.eu/publications/2018-optimal-deterrence.html"

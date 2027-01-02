@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   Suppose society prefers one alternative to another in every state of the world. Aggregation consistency requires this ranking to survive before uncertainty is resolved. The axiom links two operations: combining each person’s utilities across states and combining different people’s utilities within a state. Together with standard aggregation and social choice requirements, it forces the two operations to share a functional form. The resulting families include generalized utilitarian rules built from quasi-arithmetic means and rules based on minima or maxima.
 citation:
+  id: gonzalez2026uncertainty
   type: "report"
   issued: "2026"
   abstract-url: "https://stephanegonzalez.eu/working-papers/collective-decision-making-under-uncertainty.html"

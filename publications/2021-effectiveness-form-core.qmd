@@ -18,6 +18,7 @@ keywords:
 abstract: >-
   What do a winning candidate, a stable matching and a Nash equilibrium have in common? A game in effectiveness form specifies the alternatives that coalitions can bring about. Its core consists of the outcomes that survive all effective challenges. The paper characterizes this core axiomatically. Different specifications of coalitional power then recover the Condorcet winner, Nash equilibrium, pairwise stability and stable matchings. Restricting the general characterization to these settings yields axioms for the corresponding stability concepts.
 citation:
+  id: gonzalez2021effectiveness
   type: "article-journal"
   issued: "2021"
   abstract-url: "https://stephanegonzalez.eu/publications/2021-effectiveness-form-core.html"

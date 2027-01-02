@@ -17,6 +17,7 @@ keywords:
 abstract: >-
   A utilitarian decision maximizes total utility. A maximin decision gives priority to the welfare of the worst-off person. How far apart are the axiomatic foundations of these two criteria? Both satisfy four requirements on social choice: nonemptiness, anonymity, unanimity and continuity. The paper introduces three ways of requiring choices to be consistent and studies how each interacts with those four requirements. The resulting characterizations identify which changes in consistency account for the difference between the Bentham and Rawls solutions.
 citation:
+  id: gonzalez2024consistency
   type: "article-journal"
   issued: "2024"
   abstract-url: "https://stephanegonzalez.eu/publications/2024-story-of-consistency.html"

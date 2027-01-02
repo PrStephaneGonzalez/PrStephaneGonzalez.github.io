@@ -1,7 +1,9 @@
 project:
   type: website
   output-dir: _site
-  post-render: scripts/ensure_listing_manifest.py
+  post-render:
+    - scripts/ensure_listing_manifest.py
+    - scripts/paper_metadata.py
 
 execute:
   enabled: false

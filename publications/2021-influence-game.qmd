@@ -20,6 +20,7 @@ keywords:
 abstract: >-
   In INFLUENCE, each vertex belongs to one of two colours. One player captures a vertex of their colour and its successors, while the other plays in the opposite direction and captures predecessors. Each captured vertex scores one point. Passing never gives a player an advantage. On a single path with alternating colours, the first player has a winning strategy, yet the margin under optimal play cannot exceed five points, whatever the length of the path. On other graphs, even a player whose colour is initially very rare can capture almost every vertex.
 citation:
+  id: duchene2021influence
   type: "article-journal"
   issued: "2021"
   abstract-url: "https://stephanegonzalez.eu/publications/2021-influence-game.html"

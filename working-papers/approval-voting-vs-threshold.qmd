@@ -19,6 +19,7 @@ keywords:
 abstract: >-
   Approval voting selects the options with the most support. A certification procedure instead asks whether each option meets an approval threshold. Starting from the same binary evaluations, these procedures can return different sets of options. The paper characterizes proportional threshold methods through consistency conditions that connect decisions across populations and opinion profiles. It then identifies a closely related characterization of approval voting, isolating the differences between selecting winners and certifying options.
 citation:
+  id: cato2022approval
   type: "manuscript"
   issued: "2022"
   abstract-url: "https://stephanegonzalez.eu/working-papers/approval-voting-vs-threshold.html"
