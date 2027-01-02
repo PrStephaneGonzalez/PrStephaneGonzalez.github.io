@@ -1,14 +1,36 @@
 ---
 title: "An Axiomatic Characterization of the Knapsack Budget Allocation Rule"
+subtitle: "Working paper (2025)"
 author:
-  - Federica Ceron
-  - Stéphane Gonzalez
-  - Adriana Navarro-Ramos
-date: 2025-01-01
-categories: [Budget Allocation, Axiomatic Methods]
-params:
-  venue: "Working paper"
-  status: "working paper"
+  - "Federica Ceron"
+  - "Stéphane Gonzalez"
+  - "Adriana Navarro-Ramos"
+lang: "en"
+categories:
+  - "Budget Allocation"
+  - "Axiomatic Methods"
+description-meta: "An axiomatic foundation for the knapsack choice rule and for budget allocation mechanisms that rank feasible bundles by ordered priorities."
+keywords:
+  - "Knapsack rule"
+  - "Budget allocation"
+  - "Indivisible goods"
+  - "Combinatorial choice"
+abstract: >-
+  We provide the first axiomatic characterization of the knapsack choice rule—a budget allocation mechanism that selects a subset of items maximizing total value under a hard budget constraint. Our result embeds the knapsack choice rule within a broader class of Prioritize-and-Choose (P&C) mechanisms, which assign vectors of scores to items across ordered priority tiers and rank bundles by comparing their additive scores lexicographically, following this priority order. We characterize both the knapsack choice rule and the full class of P&C mechanisms using simple normative principles, offering a foundation for discrete allocation under budget constraints.
+citation:
+  type: "manuscript"
+  issued: "2025"
+  abstract-url: "https://stephanegonzalez.eu/working-papers/knapsack-budget-allocation-rule.html"
+google-scholar: true
 ---
 
-*Working paper* (working paper).
+[Manuscript (Drive)](https://drive.google.com/file/d/1ohZOChhUraWmsfbry4vOygneIh3gKfo3/view)
+
+**Keywords** · Knapsack rule · Budget allocation · Indivisible goods · Combinatorial choice
+
+## Related papers
+
+- [An axiomatic characterization of the proportional threshold methods: A geometric approach](../publications/2026-proportional-threshold-methods.qmd)
+- [Approval voting without ballot restrictions](../publications/2021-approval-voting.qmd)
+
+[← All research](../research.qmd)

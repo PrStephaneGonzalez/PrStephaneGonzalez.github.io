@@ -1,6 +1,6 @@
 ---
 title: "Research"
-description-meta: "Research, publications, working papers, conference presentations and invited seminars of Stéphane Gonzalez, Professor of Economics at Université Jean Monnet and GATE Lyon Saint-Étienne."
+description-meta: "Research by Stéphane Gonzalez on approval voting, cooperative games, the core, social choice and decision-making under uncertainty. Abstracts, citations and working papers."
 ---
 
 ::: {.sg-notice}
@@ -11,44 +11,68 @@ description-meta: "Research, publications, working papers, conference presentati
 Economic Theory · Game Theory · Social Choice · Coalition Formation · Axiomatic methods
 
 ## Publications
-1. **[Filters in abstract aggregation with infinite sequences of signals](https://doi.org/10.1016/j.mathsocsci.2026.102551)**, Susumu Cato, Stéphane Gonzalez, Eric Rémila, Philippe Solal, *Mathematical Social Sciences*, July 2026.
 
-1. **[An axiomatic characterization of the proportional threshold methods: A geometric approach](https://doi.org/10.1007/s00355-025-01618-6)**, Susumu Cato, Stéphane Gonzalez, Eric Rémila, Philippe Solal, *Social Choice and Welfare*, May 2026, Volume 66, 619–645.
+1. **[Filters in abstract aggregation with infinite sequences of signals](working-papers/filters-abstract-aggregation.qmd)**\
+   Susumu Cato, Stéphane Gonzalez, Eric Rémila, Philippe Solal. *Mathematical Social Sciences* 142, article 102551 (2026) · [DOI](https://doi.org/10.1016/j.mathsocsci.2026.102551)
 
-1. **[Axiomatization and Implementation via objections structure](https://doi.org/10.1007/s11238-025-10051-1)**, Aymeric Lardon, Stéphane Gonzalez, *Theory and Decision*, September 2025, Volume 99, 393–405.
+1. **[An axiomatic characterization of the proportional threshold methods: A geometric approach](publications/2026-proportional-threshold-methods.qmd)**\
+   Susumu Cato, Stéphane Gonzalez, Eric Rémila, Philippe Solal. *Social Choice and Welfare* 66(3), 619–645 (2026) · [DOI](https://doi.org/10.1007/s00355-025-01618-6)
 
-1. **[A Story of Consistency: Bridging the gap between Bentham and Rawls foundations](https://doi.org/10.1007/s11229-024-04612-0)**, Stéphane Gonzalez, Nikolaos Pnevmatikos, *Synthese*, June 2024, Volume 203, article number 208.
+1. **[Axiomatization and implementation via objections structures](publications/2025-objections-structure.qmd)**\
+   Aymeric Lardon, Stéphane Gonzalez. *Theory and Decision* 99(1), 393–405 (2025) · [DOI](https://doi.org/10.1007/s11238-025-10051-1)
 
-1. **[Axiomatic characterizations of the core without consistency](https://doi.org/10.1007/s00182-022-00835-y)**, Sylvain Béal, Stéphane Gonzalez, Philippe Solal, Peter Sudhölter, *International Journal of Game Theory*, September 2023, Volume 53(3), 687–701.
+1. **[A Story of Consistency: Bridging the gap between Bentham and Rawls foundations](publications/2024-story-of-consistency.qmd)**\
+   Stéphane Gonzalez, Nikolaos Pnevmatikos. *Synthese* 203(6), article 208 (2024) · [DOI](https://doi.org/10.1007/s11229-024-04612-0)
 
-1. **[Sharing the Global Outcomes of Finite Natural Resource Exploitation: A Dynamic Coalitional Stability Perspective](https://doi.org/10.1016/j.mathsocsci.2022.05.003)**, Stéphane Gonzalez, Fatma Zahra Rostom, *Mathematical Social Sciences*, September 2022, Volume 119, 1–10.
+1. **[Axiomatic characterizations of the core without consistency](publications/2023-core-without-consistency.qmd)**\
+   Sylvain Béal, Stéphane Gonzalez, Philippe Solal, Peter Sudhölter. *International Journal of Game Theory* 52(3), 687–701 (2023) · [DOI](https://doi.org/10.1007/s00182-022-00835-y)
 
-1. **[Axiomatic foundations of the core for games in effectiveness form](https://doi.org/10.1016/j.mathsocsci.2021.09.001)**, Stéphane Gonzalez, Aymeric Lardon, *Mathematical Social Sciences*, November 2021, Volume 114, 28–38.
+1. **[Sharing the Global Outcomes of Finite Natural Resource Exploitation: A Dynamic Coalitional Stability Perspective](publications/2022-resource-exploitation.qmd)**\
+   Stéphane Gonzalez, Fatma Zahra Rostom. *Mathematical Social Sciences* 119, 1–10 (2022) · [DOI](https://doi.org/10.1016/j.mathsocsci.2022.05.003)
 
-1. **[Approval voting without ballot restrictions](https://doi.org/10.3982/TE4087)**, Federica Ceron, Stéphane Gonzalez, *Theoretical Economics*, July 2021, Volume 16, Issue 3, 759–775.
+1. **[Axiomatic foundations of the core for games in effectiveness form](publications/2021-effectiveness-form-core.qmd)**\
+   Stéphane Gonzalez, Aymeric Lardon. *Mathematical Social Sciences* 114, 28–38 (2021) · [DOI](https://doi.org/10.1016/j.mathsocsci.2021.09.001)
 
-1. **[INFLUENCE: A partizan scoring game on graphs](https://doi.org/10.1016/j.tcs.2021.05.028)**, Eric Duchêne, Stéphane Gonzalez, Aline Parreau, Eric Rémila, Philippe Solal, *Theoretical Computer Science*, July 2021, Volumes 878–879, 26–46. <small>[▶ Play the game](apps/influence/index.html?lang=en)</small>
+1. **[Approval voting without ballot restrictions](publications/2021-approval-voting.qmd)**\
+   Federica Ceron, Stéphane Gonzalez. *Theoretical Economics* 16(3), 759–775 (2021) · [DOI](https://doi.org/10.3982/TE4087)
 
-1. **[Dilemma with approval and disapproval votes](https://doi.org/10.1007/s00355-019-01194-6)**, Stéphane Gonzalez, Annick Laruelle, Philippe Solal, *Social Choice and Welfare*, August 2019, Volume 53, Issue 3, 497–517.
+1. **[INFLUENCE: A partizan scoring game on graphs](publications/2021-influence-game.qmd)**\
+   Eric Duchêne, Stéphane Gonzalez, Aline Parreau, Eric Rémila, Philippe Solal. *Theoretical Computer Science* 878–879, 26–46 (2021) · [DOI](https://doi.org/10.1016/j.tcs.2021.05.028) · [Play INFLUENCE](apps/influence/index.html?lang=en)
 
-1. **[The social cost problem, rights and the (non)empty core](https://doi.org/10.1111/jpet.12334)**, Stéphane Gonzalez, Alain Marciano, Philippe Solal, *Journal of Public Economic Theory*, April 2019, Volume 21, Issue 2, 347–365.
+1. **[Dilemma with approval and disapproval votes](publications/2019-approval-disapproval.qmd)**\
+   Stéphane Gonzalez, Annick Laruelle, Philippe Solal. *Social Choice and Welfare* 53(3), 497–517 (2019) · [DOI](https://doi.org/10.1007/s00355-019-01194-6)
 
-1. **[Optimal deterrence of cooperation](https://doi.org/10.1007/s00182-017-0584-8)**, Stéphane Gonzalez, Aymeric Lardon, *International Journal of Game Theory*, March 2018, Volume 47, Issue 1, 207–227.
+1. **[The social cost problem, rights, and the (non)empty core](publications/2019-social-cost-problem.qmd)**\
+   Stéphane Gonzalez, Alain Marciano, Philippe Solal. *Journal of Public Economic Theory* 21(2), 347–365 (2019) · [DOI](https://doi.org/10.1111/jpet.12334)
 
-1. **[De nouveaux éclairages sur le théorème de Coase et la vacuité du cœur à trois joueurs](https://www.cairn.info/revue-d-economie-politique-2017-4-page-579.htm)**, Stéphane Gonzalez, Alain Marciano, *Revue d'économie politique*, September 2017, Volume 127, Issue 4, 579–600.
+1. **[Optimal deterrence of cooperation](publications/2018-optimal-deterrence.qmd)**\
+   Stéphane Gonzalez, Aymeric Lardon. *International Journal of Game Theory* 47(1), 207–227 (2018) · [DOI](https://doi.org/10.1007/s00182-017-0584-8)
 
-1. **[Multicoalitional solutions](https://doi.org/10.1016/j.jmateco.2016.02.006)**, Stéphane Gonzalez, Michel Grabisch, *Journal of Mathematical Economics*, May 2016, Volume 64, 1–10.
+1. **[De nouveaux éclairages sur le théorème de Coase et la vacuité du cœur](publications/2017-coase-core.qmd)**\
+   Stéphane Gonzalez, Alain Marciano. *Revue d'économie politique* 127(4), 579–600 (2017) · [DOI](https://doi.org/10.3917/redp.274.0579)
 
-1. **[Autonomous coalitions](https://doi.org/10.1007/s10479-015-1951-0)**, Stéphane Gonzalez, Michel Grabisch, *Annals of Operations Research*, December 2015, Volume 235, Issue 1, 301–317.
+1. **[Multicoalitional solutions](publications/2016-multicoalitional-solutions.qmd)**\
+   Stéphane Gonzalez, Michel Grabisch. *Journal of Mathematical Economics* 64, 1–10 (2016) · [DOI](https://doi.org/10.1016/j.jmateco.2016.02.006)
 
-1. **[Preserving coalitional rationality for non-balanced games](https://doi.org/10.1007/s00182-014-0451-9)**, Stéphane Gonzalez, Michel Grabisch, *International Journal of Game Theory*, August 2015, Volume 44, Issue 3, 733–760.
+1. **[Autonomous coalitions](publications/2015-autonomous-coalitions.qmd)**\
+   Stéphane Gonzalez, Michel Grabisch. *Annals of Operations Research* 235(1), 301–317 (2015) · [DOI](https://doi.org/10.1007/s10479-015-1951-0)
+
+1. **[Preserving coalitional rationality for non-balanced games](publications/2015-preserving-coalitional-rationality.qmd)**\
+   Stéphane Gonzalez, Michel Grabisch. *International Journal of Game Theory* 44(3), 733–760 (2015) · [DOI](https://doi.org/10.1007/s00182-014-0451-9)
 
 ## Working papers
 
-1. **[Approval Voting with Fixed Electorates, Fixed Agendas and No Ballot Assumptions](https://hal.science/hal-05717382)**, Raffaele Berzi, Stéphane Gonzalez.
-1. **[Consistency in collective decision-making under uncertainty: an axiomatic approach](https://www.gate.cnrs.fr/RePEc/2026/2604.pdf)**, Stéphane Gonzalez, Le-Nhat-Linh Huynh.
-1. **[An Axiomatic Characterization of the Knapsack Budget Allocation Rule](https://drive.google.com/file/d/1ohZOChhUraWmsfbry4vOygneIh3gKfo3/view)**, Federica Ceron, Stéphane Gonzalez, Adriana Navarro Ramos.
-1. **[Approval voting versus proportional threshold methods: so far and yet so near](https://shs.hal.science/halshs-03858356)**, Susumu Cato, Stéphane Gonzalez, Eric Rémila, Philippe Solal.
+1. **[Approval Voting with Fixed Electorates, Fixed Agendas and No Ballot Assumptions](working-papers/approval-voting-fixed-electorates.qmd)**\
+   Raffaele Berzi, Stéphane Gonzalez. *Working paper · HAL hal-05717382* (2026) · [HAL](https://hal.science/hal-05717382)
+
+1. **[Consistency in collective decision-making under uncertainty: an axiomatic approach](working-papers/collective-decision-making-under-uncertainty.qmd)**\
+   Stéphane Gonzalez, Le-Nhat-Linh Huynh. *GATE Working Paper 2604* (2026) · [GATE (PDF)](https://www.gate.cnrs.fr/RePEc/2026/2604.pdf)
+
+1. **[An Axiomatic Characterization of the Knapsack Budget Allocation Rule](working-papers/knapsack-budget-allocation-rule.qmd)**\
+   Federica Ceron, Stéphane Gonzalez, Adriana Navarro-Ramos. *Working paper* (2025) · [Manuscript (Drive)](https://drive.google.com/file/d/1ohZOChhUraWmsfbry4vOygneIh3gKfo3/view)
+
+1. **[Approval voting versus proportional threshold methods: so far and yet so near](working-papers/approval-voting-vs-threshold.qmd)**\
+   Susumu Cato, Stéphane Gonzalez, Eric Rémila, Philippe Solal. *Working paper · HAL halshs-03858356* (2022) · [HAL](https://shs.hal.science/halshs-03858356)
 
 ## List of peer-reviewed international conference presentations
 

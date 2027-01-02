@@ -1,15 +1,42 @@
 ---
 title: "Filters in abstract aggregation with infinite sequences of signals"
+subtitle: "Mathematical Social Sciences 142, article 102551 (2026)"
 author:
-  - Susumu Cato
-  - Stéphane Gonzalez
-  - Eric Rémila
-  - Philippe Solal
-date: 2025-01-01
-categories: [Aggregation, Social Choice]
-params:
-  venue: "Working paper"
-  status: "working paper"
+  - "Susumu Cato"
+  - "Stéphane Gonzalez"
+  - "Eric Rémila"
+  - "Philippe Solal"
+lang: "en"
+categories:
+  - "Aggregation"
+  - "Social Choice"
+description-meta: "How do decisive coalitions form filters and ultrafilters when a rule aggregates a countably infinite sequence of votes, judgments or signals?"
+keywords:
+  - "Abstract aggregation"
+  - "Decisive coalitions"
+  - "Infinite populations"
+  - "Filters"
+  - "Ultrafilters"
+abstract: >-
+  Each member of a countably infinite population reports a signal. The rule may select a signal or remain silent. A coalition is decisive if agreement among its members suffices to secure their signal, whatever everyone else reports. Under unanimity and hybrid invariance, the decisive coalitions form a filter. Adding completeness and neutrality across signals yields an ultrafilter. For a finite set of possible signals, the paper also characterizes the corresponding agreement rules. Such a rule accepts a signal exactly when all members of some coalition in the specified filter or ultrafilter report it.
+citation:
+  type: "article-journal"
+  issued: "2026"
+  abstract-url: "https://stephanegonzalez.eu/working-papers/filters-abstract-aggregation.html"
+  container-title: "Mathematical Social Sciences"
+  volume: "142"
+  page: "102551"
+  doi: "10.1016/j.mathsocsci.2026.102551"
+google-scholar: true
 ---
 
-*Working paper* (working paper).
+[Published article](https://doi.org/10.1016/j.mathsocsci.2026.102551)
+
+**Keywords** · Abstract aggregation · Decisive coalitions · Infinite populations · Filters · Ultrafilters
+
+## Related papers
+
+- [An axiomatic characterization of the proportional threshold methods: A geometric approach](../publications/2026-proportional-threshold-methods.qmd)
+- [Approval voting without ballot restrictions](../publications/2021-approval-voting.qmd)
+
+[← All research](../research.qmd)

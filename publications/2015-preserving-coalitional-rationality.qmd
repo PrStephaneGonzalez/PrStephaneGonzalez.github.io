@@ -1,15 +1,41 @@
 ---
 title: "Preserving coalitional rationality for non-balanced games"
+subtitle: "International Journal of Game Theory 44(3), 733–760 (2015)"
 author:
-  - Stéphane Gonzalez
-  - Michel Grabisch
-date: 2015-08-01
-categories: [Game Theory, Cooperative Games]
-params:
-  venue: "[International Journal of Game Theory](https://doi.org/10.1007/s00182-014-0451-9)"
-  status: "published"
-doi: "10.1007/s00182-014-0451-9"
-url: "https://doi.org/10.1007/s00182-014-0451-9"
-description: "10.1007/s00182-014-0451-9"
+  - "Stéphane Gonzalez"
+  - "Michel Grabisch"
+lang: "en"
+categories:
+  - "Game Theory"
+  - "Cooperative Games"
+description-meta: "How can coalitions retain their guarantees when the core is empty? Group allocations and the minimal negotiation set in non-balanced games."
+keywords:
+  - "Coalitional rationality"
+  - "Non-balanced games"
+  - "Additive core"
+  - "Minimal negotiation set"
+abstract: >-
+  When the core of a transferable utility game is empty, no division of the total payoff among individuals meets every coalition’s claim. The paper considers allocations that can reserve part of the payoff for groups. In the k-additive core, these groups have at most k members. Allowing pairs already ensures existence, but the resulting set is unbounded. The minimal negotiation set narrows the available allocations while preserving coalitional rationality. The framework also gives an interpretation of the extended core in terms of payments assigned to the grand coalition.
+citation:
+  type: "article-journal"
+  issued: "2015"
+  abstract-url: "https://stephanegonzalez.eu/publications/2015-preserving-coalitional-rationality.html"
+  container-title: "International Journal of Game Theory"
+  volume: "44"
+  issue: "3"
+  page: "733-760"
+  doi: "10.1007/s00182-014-0451-9"
+google-scholar: true
 ---
-*International Journal of Game Theory* (published).
+
+[Published article](https://doi.org/10.1007/s00182-014-0451-9)
+
+**Keywords** · Coalitional rationality · Non-balanced games · Additive core · Minimal negotiation set
+
+## Related papers
+
+- [Axiomatic characterizations of the core without consistency](2023-core-without-consistency.qmd)
+- [Multicoalitional solutions](2016-multicoalitional-solutions.qmd)
+- [Autonomous coalitions](2015-autonomous-coalitions.qmd)
+
+[← All research](../research.qmd)

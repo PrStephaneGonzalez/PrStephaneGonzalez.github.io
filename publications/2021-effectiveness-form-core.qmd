@@ -1,15 +1,41 @@
 ---
 title: "Axiomatic foundations of the core for games in effectiveness form"
+subtitle: "Mathematical Social Sciences 114, 28–38 (2021)"
 author:
-  - Stéphane Gonzalez
-  - Aymeric Lardon
-date: 2021-11-01
-categories: [Game Theory, Cooperative Games]
-params:
-  venue: "[Mathematical Social Sciences](https://doi.org/10.1016/j.mathsocsci.2021.09.001)"
-  status: "published"
-doi: "10.1016/j.mathsocsci.2021.09.001"
-url: "https://doi.org/10.1016/j.mathsocsci.2021.09.001"
-description: "10.1016/j.mathsocsci.2021.09.001"
+  - "Stéphane Gonzalez"
+  - "Aymeric Lardon"
+lang: "en"
+categories:
+  - "Game Theory"
+  - "Cooperative Games"
+description-meta: "The core of games in effectiveness form connects Condorcet winners, Nash equilibria, pairwise stable networks and stable matchings."
+keywords:
+  - "Effectiveness form"
+  - "Core"
+  - "Condorcet winner"
+  - "Nash equilibrium"
+  - "Stable matching"
+abstract: >-
+  What do a winning candidate, a stable matching and a Nash equilibrium have in common? A game in effectiveness form specifies the alternatives that coalitions can bring about. Its core consists of the outcomes that survive all effective challenges. The paper characterizes this core axiomatically. Different specifications of coalitional power then recover the Condorcet winner, Nash equilibrium, pairwise stability and stable matchings. Restricting the general characterization to these settings yields axioms for the corresponding stability concepts.
+citation:
+  type: "article-journal"
+  issued: "2021"
+  abstract-url: "https://stephanegonzalez.eu/publications/2021-effectiveness-form-core.html"
+  container-title: "Mathematical Social Sciences"
+  volume: "114"
+  page: "28-38"
+  doi: "10.1016/j.mathsocsci.2021.09.001"
+google-scholar: true
 ---
-*Mathematical Social Sciences* (published).
+
+[Published article](https://doi.org/10.1016/j.mathsocsci.2021.09.001)
+
+**Keywords** · Effectiveness form · Core · Condorcet winner · Nash equilibrium · Stable matching
+
+## Related papers
+
+- [Axiomatization and implementation via objections structures](2025-objections-structure.qmd)
+- [Axiomatic characterizations of the core without consistency](2023-core-without-consistency.qmd)
+- [Optimal deterrence of cooperation](2018-optimal-deterrence.qmd)
+
+[← All research](../research.qmd)

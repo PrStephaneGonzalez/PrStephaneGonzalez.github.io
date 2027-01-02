@@ -1,13 +1,35 @@
 ---
 title: "Approval Voting with Fixed Electorates, Fixed Agendas and No Ballot Assumptions"
+subtitle: "Working paper · HAL hal-05717382 (2026)"
 author:
-  - Raffaele Berzi
-  - Stéphane Gonzalez
-date: 2026-01-01
-categories: [Voting, Social Choice]
-params:
-  venue: "Working paper"
-  status: "working paper"
+  - "Raffaele Berzi"
+  - "Stéphane Gonzalez"
+lang: "en"
+categories:
+  - "Voting"
+  - "Social Choice"
+description-meta: "Approval voting can be characterized with a fixed electorate and agenda, without imposing a ballot format or comparing different populations."
+keywords:
+  - "Approval voting"
+  - "Fixed electorates"
+  - "Positive responsiveness"
+  - "Ballot design"
+abstract: >-
+  Can one derive approval voting when both the voters and the candidates stay fixed? The paper leaves the format of a ballot open and avoids comparisons between electorates. A richness requirement allows every nonempty set of candidates to be selected at some unanimous profile. A second axiom requires the selection of candidates supported by all voters. Together with two forms of positive responsiveness adapted to this setting, these conditions characterize approval voting without an axiom of population consistency.
+citation:
+  type: "manuscript"
+  issued: "2026"
+  abstract-url: "https://stephanegonzalez.eu/working-papers/approval-voting-fixed-electorates.html"
+google-scholar: true
 ---
 
-*Working paper*. [HAL](https://hal.science/hal-05717382).
+[HAL](https://hal.science/hal-05717382)
+
+**Keywords** · Approval voting · Fixed electorates · Positive responsiveness · Ballot design
+
+## Related papers
+
+- [Approval voting without ballot restrictions](../publications/2021-approval-voting.qmd)
+- [Dilemma with approval and disapproval votes](../publications/2019-approval-disapproval.qmd)
+
+[← All research](../research.qmd)

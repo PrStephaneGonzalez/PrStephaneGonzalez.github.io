@@ -1,15 +1,39 @@
 ---
 title: "Multicoalitional solutions"
+subtitle: "Journal of Mathematical Economics 64, 1–10 (2016)"
 author:
-  - Stéphane Gonzalez
-  - Michel Grabisch
-date: 2016-05-01
-categories: [Game Theory, Cooperative Games]
-params:
-  venue: "[Journal of Mathematical Economics](https://doi.org/10.1016/j.jmateco.2016.02.006)"
-  status: "published"
-doi: "10.1016/j.jmateco.2016.02.006"
-url: "https://doi.org/10.1016/j.jmateco.2016.02.006"
-description: "10.1016/j.jmateco.2016.02.006"
+  - "Stéphane Gonzalez"
+  - "Michel Grabisch"
+lang: "en"
+categories:
+  - "Game Theory"
+  - "Cooperative Games"
+description-meta: "Multicoalitional solutions specify both payoffs and the time each coalition spends producing the income needed to finance them."
+keywords:
+  - "Production games"
+  - "Multicoalitional solutions"
+  - "Aspiration core"
+  - "Time allocation"
+abstract: >-
+  When the worth of a coalition is a rate of production, a payoff vector leaves open how long each group needs to work. A multicoalitional solution pairs payoffs with a schedule of coalition activity. This makes it possible to examine the feasibility and stability of a production plan together. The paper relates two resulting core concepts to the aspiration core and the c-core. It also shows how to implement the corresponding allocations in a noncooperative setting.
+citation:
+  type: "article-journal"
+  issued: "2016"
+  abstract-url: "https://stephanegonzalez.eu/publications/2016-multicoalitional-solutions.html"
+  container-title: "Journal of Mathematical Economics"
+  volume: "64"
+  page: "1-10"
+  doi: "10.1016/j.jmateco.2016.02.006"
+google-scholar: true
 ---
-*Journal of Mathematical Economics* (published).
+
+[Published article](https://doi.org/10.1016/j.jmateco.2016.02.006)
+
+**Keywords** · Production games · Multicoalitional solutions · Aspiration core · Time allocation
+
+## Related papers
+
+- [Autonomous coalitions](2015-autonomous-coalitions.qmd)
+- [Preserving coalitional rationality for non-balanced games](2015-preserving-coalitional-rationality.qmd)
+
+[← All research](../research.qmd)

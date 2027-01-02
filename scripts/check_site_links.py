@@ -38,9 +38,15 @@ class Page(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.links = []
         self.base = None
+        self.meta = {}
+        self.has_abstract = False
 
     def handle_starttag(self, tag, attrs):
         values = dict(attrs)
+        if tag == "meta" and values.get("name") and values.get("content"):
+            self.meta.setdefault(values["name"], []).append(values["content"])
+        if "abstract" in (values.get("class") or "").split():
+            self.has_abstract = True
         if tag == "base" and self.base is None:
             self.base = values.get("href")
         for attr in ATTRIBUTES.get(tag, ()):
@@ -95,6 +101,8 @@ def check_site(root):
 
     if not root.is_dir() or not html_files:
         return ["Missing rendered site / no HTML files"], 0, 0
+    papers = set()
+    research_links = set()
     for page in html_files:
         relative = page.relative_to(root).as_posix()
         parser = Page()
@@ -104,6 +112,26 @@ def check_site(root):
             context = urljoin(context, parser.base)
         for kind, url in parser.links:
             check(relative, context, url, kind)
+            if relative == "research.html" and kind == "a[href]":
+                research_links.add(urljoin(context, url))
+        if page.parent in (root / "publications", root / "working-papers"):
+            papers.add(relative)
+            required = {"citation_title", "citation_author", "citation_publication_date",
+                        "description"}
+            if "citation_journal_title" in parser.meta:
+                required.update({"citation_volume", "citation_doi"})
+            for field in sorted(required.difference(parser.meta)):
+                errors.add(f"{relative}: missing {field}")
+            if not parser.has_abstract:
+                errors.add(f"{relative}: missing abstract")
+            for doi in parser.meta.get("citation_doi", []):
+                if ("a[href]", "https://doi.org/" + doi) not in parser.links:
+                    errors.add(f"{relative}: missing article link for DOI {doi}")
+
+    for paper in papers:
+        if urljoin(BASE, paper) not in research_links:
+            errors.add(f"{paper}: missing link from Research")
+    print(f"Checked {len(papers)} research pages for abstracts, metadata and links.")
 
     sitemap = root / "sitemap.xml"
     try:

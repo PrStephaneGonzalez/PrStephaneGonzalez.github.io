@@ -1,15 +1,40 @@
 ---
-title: "Axiomatization and Implementation via objections structure"
+title: "Axiomatization and implementation via objections structures"
+subtitle: "Theory and Decision 99(1), 393–405 (2025)"
 author:
-  - Aymeric Lardon
-  - Stéphane Gonzalez
-date: 2025-09-01
-categories: [Implementation, Social Choice]
-params:
-  venue: "[Theory and Decision](https://doi.org/10.1007/s11238-025-10051-1)"
-  status: "published"
-doi: "10.1007/s11238-025-10051-1"
-url: "https://doi.org/10.1007/s11238-025-10051-1"
-description: "10.1007/s11238-025-10051-1"
+  - "Aymeric Lardon"
+  - "Stéphane Gonzalez"
+lang: "en"
+categories:
+  - "Implementation"
+  - "Social Choice"
+description-meta: "An objection function describes who can challenge a social outcome and which rules can be implemented through objections structures."
+keywords:
+  - "Implementation"
+  - "Social choice"
+  - "Rights structures"
+  - "Objections"
+abstract: >-
+  How can an institution distribute power without listing every coalition entitled to overturn the status quo? An objection function describes the challenges available in a society and determines which outcomes survive. The paper characterizes the set of stable outcomes, called Ω-equilibria, using surjectivity, monotonicity and attractivity. A separate condition, O-consistency, characterizes the social choice rules that an objections structure can implement. Applying both results to rights structures connects the design of institutions to the stability of their outcomes.
+citation:
+  type: "article-journal"
+  issued: "2025"
+  abstract-url: "https://stephanegonzalez.eu/publications/2025-objections-structure.html"
+  container-title: "Theory and Decision"
+  volume: "99"
+  issue: "1"
+  page: "393-405"
+  doi: "10.1007/s11238-025-10051-1"
+google-scholar: true
 ---
-*Theory and Decision* (published).
+
+[Published article](https://doi.org/10.1007/s11238-025-10051-1)
+
+**Keywords** · Implementation · Social choice · Rights structures · Objections
+
+## Related papers
+
+- [Axiomatic foundations of the core for games in effectiveness form](2021-effectiveness-form-core.qmd)
+- [The social cost problem, rights, and the (non)empty core](2019-social-cost-problem.qmd)
+
+[← All research](../research.qmd)

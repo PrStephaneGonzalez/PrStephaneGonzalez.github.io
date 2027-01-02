@@ -1,16 +1,42 @@
 ---
-title: "The social cost problem, rights and the (non)empty core"
+title: "The social cost problem, rights, and the (non)empty core"
+subtitle: "Journal of Public Economic Theory 21(2), 347–365 (2019)"
 author:
-  - Stéphane Gonzalez
-  - Alain Marciano
-  - Philippe Solal
-date: 2019-04-01
-categories: [Law and Economics, Cooperative Games]
-params:
-  venue: "[Journal of Public Economic Theory](https://doi.org/10.1111/jpet.12334)"
-  status: "published"
-doi: "10.1111/jpet.12334"
-url: "https://doi.org/10.1111/jpet.12334"
-description: "10.1111/jpet.12334"
+  - "Stéphane Gonzalez"
+  - "Alain Marciano"
+  - "Philippe Solal"
+lang: "en"
+categories:
+  - "Law and Economics"
+  - "Cooperative Games"
+description-meta: "Which assignments of rights permit stable bargaining between a polluter and several victims? A cooperative game analysis of the Coase theorem."
+keywords:
+  - "Coase theorem"
+  - "Property rights"
+  - "Externalities"
+  - "Core"
+abstract: >-
+  One polluter can harm several people. The assignment of rights determines what each coalition can achieve by bargaining and therefore which payoffs survive coalitional objections. The core is guaranteed to be nonempty precisely when rights go to the polluter or to the victims collectively. A stronger objective requires a stable allocation that fully compensates the victims for the damage. No assignment of rights can guarantee that outcome while also denying each individual victim a veto over agreements among the other parties.
+citation:
+  type: "article-journal"
+  issued: "2019"
+  abstract-url: "https://stephanegonzalez.eu/publications/2019-social-cost-problem.html"
+  container-title: "Journal of Public Economic Theory"
+  volume: "21"
+  issue: "2"
+  page: "347-365"
+  doi: "10.1111/jpet.12334"
+google-scholar: true
 ---
-*Journal of Public Economic Theory* (published).
+
+[Published article](https://doi.org/10.1111/jpet.12334)
+
+**Keywords** · Coase theorem · Property rights · Externalities · Core
+
+## Related papers
+
+- [De nouveaux éclairages sur le théorème de Coase et la vacuité du cœur](2017-coase-core.qmd)
+- [Axiomatization and implementation via objections structures](2025-objections-structure.qmd)
+- [Sharing the Global Outcomes of Finite Natural Resource Exploitation: A Dynamic Coalitional Stability Perspective](2022-resource-exploitation.qmd)
+
+[← All research](../research.qmd)

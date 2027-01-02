@@ -1,13 +1,40 @@
 ---
-title: "De nouveaux éclairages sur le théorème de Coase et la vacuité du cœur à trois joueurs"
+title: "De nouveaux éclairages sur le théorème de Coase et la vacuité du cœur"
+subtitle: "Revue d'économie politique 127(4), 579–600 (2017)"
 author:
-  - Stéphane Gonzalez
-  - Alain Marciano
-date: 2017-09-01
-categories: [Law and Economics, Cooperative Games]
-params:
-  venue: "Revue d'économie politique"
-  status: "published"
+  - "Stéphane Gonzalez"
+  - "Alain Marciano"
+lang: "fr"
+categories:
+  - "Law and Economics"
+  - "Cooperative Games"
+description-meta: "Un pollueur et deux victimes peuvent-ils conclure un accord stable ? Le rôle des droits et de la responsabilité dans le théorème de Coase."
+keywords:
+  - "Théorème de Coase"
+  - "Cœur"
+  - "Jeux coopératifs"
+  - "Externalités"
+abstract: >-
+  Un pollueur négocie avec deux personnes qui subissent un dommage. Dans quelles conditions peuvent-ils répartir les gains de façon qu’aucun groupe n’ait intérêt à renégocier séparément ? Le jeu coopératif associé permet d’étudier cette question en examinant la vacuité du cœur. La réponse dépend des droits attribués à chacun, de la responsabilité du pollueur et de la possibilité de transférer l’externalité. Des contre-exemples délimitent les cas où un accord stable est garanti. Lorsque l’externalité est non transférable, même une personne absente de la négociation peut en influencer l’issue.
+citation:
+  type: "article-journal"
+  issued: "2017"
+  abstract-url: "https://stephanegonzalez.eu/publications/2017-coase-core.html"
+  container-title: "Revue d'économie politique"
+  volume: "127"
+  issue: "4"
+  page: "579-600"
+  doi: "10.3917/redp.274.0579"
+google-scholar: true
 ---
 
-*Revue d'économie politique* (published).
+[Article publié](https://doi.org/10.3917/redp.274.0579)
+
+**Mots-clés** · Théorème de Coase · Cœur · Jeux coopératifs · Externalités
+
+## Travaux associés
+
+- [The social cost problem, rights, and the (non)empty core](2019-social-cost-problem.qmd)
+- [Axiomatic characterizations of the core without consistency](2023-core-without-consistency.qmd)
+
+[← Toutes les publications](../research.qmd)

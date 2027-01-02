@@ -1,0 +1,37 @@
+---
+title: "Consistency in collective decision-making under uncertainty: an axiomatic approach"
+subtitle: "GATE Working Paper 2604 (2026)"
+author:
+  - "Stéphane Gonzalez"
+  - "Le-Nhat-Linh Huynh"
+lang: "en"
+categories:
+  - "Social Choice"
+  - "Decision Theory"
+description-meta: "Aggregation consistency links choices across states of the world to choices across individuals when preferences depend on the state."
+keywords:
+  - "Collective choice"
+  - "State-dependent preferences"
+  - "Aggregation consistency"
+  - "Uncertainty"
+abstract: >-
+  Suppose society prefers one alternative to another in every state of the world. Aggregation consistency requires this ranking to survive before uncertainty is resolved. The axiom links two operations: combining each person’s utilities across states and combining different people’s utilities within a state. Together with standard aggregation and social choice requirements, it forces the two operations to share a functional form. The resulting families include generalized utilitarian rules built from quasi-arithmetic means and rules based on minima or maxima.
+citation:
+  type: "report"
+  issued: "2026"
+  abstract-url: "https://stephanegonzalez.eu/working-papers/collective-decision-making-under-uncertainty.html"
+  publisher: "GATE Lyon Saint-Étienne"
+  number: "2604"
+google-scholar: true
+---
+
+[GATE (PDF)](https://www.gate.cnrs.fr/RePEc/2026/2604.pdf)
+
+**Keywords** · Collective choice · State-dependent preferences · Aggregation consistency · Uncertainty
+
+## Related papers
+
+- [A Story of Consistency: Bridging the gap between Bentham and Rawls foundations](../publications/2024-story-of-consistency.qmd)
+- [Filters in abstract aggregation with infinite sequences of signals](filters-abstract-aggregation.qmd)
+
+[← All research](../research.qmd)

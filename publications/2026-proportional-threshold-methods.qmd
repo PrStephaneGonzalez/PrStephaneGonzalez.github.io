@@ -1,15 +1,42 @@
 ---
 title: "An axiomatic characterization of the proportional threshold methods: A geometric approach"
+subtitle: "Social Choice and Welfare 66(3), 619–645 (2026)"
 author:
-  - Susumu Cato
-  - Stéphane Gonzalez
-  - Eric Rémila
-  - Philippe Solal
-date: 2026-01-01
-categories: [Social Choice]
-params:
-  venue: "Social Choice and Welfare"
-  status: "forthcoming"
+  - "Susumu Cato"
+  - "Stéphane Gonzalez"
+  - "Eric Rémila"
+  - "Philippe Solal"
+lang: "en"
+categories:
+  - "Social Choice"
+description-meta: "A geometric proof characterizes voting rules that certify each option once its share of approvals reaches a common threshold."
+keywords:
+  - "Approval ballots"
+  - "Proportional thresholds"
+  - "Consistency"
+  - "Social choice"
+abstract: >-
+  Suppose voters can approve as many options as they like. A proportional threshold method certifies each option whose approval share reaches a given cutoff. Several options may qualify, or none may do so. The paper asks which restrictions on collective decisions force this way of counting support. A consistency condition relates decisions across electorates and approval profiles. The proof uses the geometry of these profiles to characterize the entire family of proportional threshold methods, leaving the level of the cutoff open.
+citation:
+  type: "article-journal"
+  issued: "2026"
+  abstract-url: "https://stephanegonzalez.eu/publications/2026-proportional-threshold-methods.html"
+  container-title: "Social Choice and Welfare"
+  volume: "66"
+  issue: "3"
+  page: "619-645"
+  doi: "10.1007/s00355-025-01618-6"
+google-scholar: true
 ---
 
-*Social Choice and Welfare* (forthcoming).
+[Published article](https://doi.org/10.1007/s00355-025-01618-6)
+
+**Keywords** · Approval ballots · Proportional thresholds · Consistency · Social choice
+
+## Related papers
+
+- [Approval voting versus proportional threshold methods: so far and yet so near](../working-papers/approval-voting-vs-threshold.qmd)
+- [Approval voting without ballot restrictions](2021-approval-voting.qmd)
+- [Approval Voting with Fixed Electorates, Fixed Agendas and No Ballot Assumptions](../working-papers/approval-voting-fixed-electorates.qmd)
+
+[← All research](../research.qmd)

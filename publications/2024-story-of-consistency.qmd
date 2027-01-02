@@ -1,13 +1,40 @@
 ---
 title: "A Story of Consistency: Bridging the gap between Bentham and Rawls foundations"
+subtitle: "Synthese 203(6), article 208 (2024)"
 author:
-  - Stéphane Gonzalez
-  - Nikolaos Pnevmatikos
-date: 2024-06-01
-categories: [Philosophy, Justice]
-params:
-  venue: "Synthese"
-  status: "published"
+  - "Stéphane Gonzalez"
+  - "Nikolaos Pnevmatikos"
+lang: "en"
+categories:
+  - "Philosophy"
+  - "Justice"
+description-meta: "What separates utilitarian choice from maximin? Three versions of consistency distinguish the Bentham and Rawls solutions within a common framework."
+keywords:
+  - "Social welfare"
+  - "Utilitarianism"
+  - "Maximin"
+  - "Consistency"
+abstract: >-
+  A utilitarian decision maximizes total utility. A maximin decision gives priority to the welfare of the worst-off person. How far apart are the axiomatic foundations of these two criteria? Both satisfy four requirements on social choice: nonemptiness, anonymity, unanimity and continuity. The paper introduces three ways of requiring choices to be consistent and studies how each interacts with those four requirements. The resulting characterizations identify which changes in consistency account for the difference between the Bentham and Rawls solutions.
+citation:
+  type: "article-journal"
+  issued: "2024"
+  abstract-url: "https://stephanegonzalez.eu/publications/2024-story-of-consistency.html"
+  container-title: "Synthese"
+  volume: "203"
+  issue: "6"
+  page: "208"
+  doi: "10.1007/s11229-024-04612-0"
+google-scholar: true
 ---
 
-*Synthese* (published).
+[Published article](https://doi.org/10.1007/s11229-024-04612-0) · [Preprint on arXiv](https://arxiv.org/abs/2303.07488)
+
+**Keywords** · Social welfare · Utilitarianism · Maximin · Consistency
+
+## Related papers
+
+- [Consistency in collective decision-making under uncertainty: an axiomatic approach](../working-papers/collective-decision-making-under-uncertainty.qmd)
+- [Sharing the Global Outcomes of Finite Natural Resource Exploitation: A Dynamic Coalitional Stability Perspective](2022-resource-exploitation.qmd)
+
+[← All research](../research.qmd)

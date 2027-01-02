@@ -1,17 +1,44 @@
 ---
 title: "Axiomatic characterizations of the core without consistency"
+subtitle: "International Journal of Game Theory 52(3), 687–701 (2023)"
 author:
-  - Sylvain Béal
-  - Stéphane Gonzalez
-  - Philippe Solal
-  - Peter Sudhölter
-date: 2023-09-01
-categories: [Game Theory, Cooperative Games]
-params:
-  venue: "[International Journal of Game Theory](https://doi.org/10.1007/s00182-022-00835-y)"
-  status: "published"
-doi: "10.1007/s00182-022-00835-y"
-url: "https://doi.org/10.1007/s00182-022-00835-y"
-description: "10.1007/s00182-022-00835-y"
+  - "Sylvain Béal"
+  - "Stéphane Gonzalez"
+  - "Philippe Solal"
+  - "Peter Sudhölter"
+lang: "en"
+categories:
+  - "Game Theory"
+  - "Cooperative Games"
+description-meta: "Axioms for the core of transferable utility games, from convex games to balanced games and beyond, without consistency across player sets."
+keywords:
+  - "Cooperative game theory"
+  - "Core"
+  - "Convex games"
+  - "Balanced games"
+  - "Superadditivity"
+abstract: >-
+  Can the core be characterized while keeping the player set fixed? The starting point is a unanimity game. Each member of its winning coalition must be able to receive the entire surplus in some allocation. On any cone of convex games containing all totally positive games, this requirement, together with efficiency, individual rationality, additivity and the null-player property, singles out the core. For balanced games it suffices to retain additivity on totally positive games and impose superadditivity elsewhere. A converse to superadditivity extends the characterization to arbitrary domains containing the totally positive games. None of these arguments requires a consistency axiom.
+citation:
+  type: "article-journal"
+  issued: "2023"
+  abstract-url: "https://stephanegonzalez.eu/publications/2023-core-without-consistency.html"
+  container-title: "International Journal of Game Theory"
+  volume: "52"
+  issue: "3"
+  page: "687-701"
+  doi: "10.1007/s00182-022-00835-y"
+google-scholar: true
 ---
-*International Journal of Game Theory* (published).
+
+[Published article](https://doi.org/10.1007/s00182-022-00835-y) · [Accepted manuscript (PDF)](https://findresearcher.sdu.dk/ws/files/228753671/Core_11_08_22_ssp.pdf)
+
+**Keywords** · Cooperative game theory · Core · Convex games · Balanced games · Superadditivity
+
+## Related papers
+
+- [Axiomatic foundations of the core for games in effectiveness form](2021-effectiveness-form-core.qmd)
+- [Preserving coalitional rationality for non-balanced games](2015-preserving-coalitional-rationality.qmd)
+- [Autonomous coalitions](2015-autonomous-coalitions.qmd)
+
+[← All research](../research.qmd)

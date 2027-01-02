@@ -1,16 +1,41 @@
 ---
 title: "Dilemma with approval and disapproval votes"
+subtitle: "Social Choice and Welfare 53(3), 497–517 (2019)"
 author:
-  - Stéphane Gonzalez
-  - Annick Laruelle
-  - Philippe Solal
-date: 2019-08-01
-categories: [Voting, Social Choice]
-params:
-  venue: "[Social Choice and Welfare](https://doi.org/10.1007/s00355-019-01194-6)"
-  status: "published"
-doi: "10.1007/s00355-019-01194-6"
-url: "https://doi.org/10.1007/s00355-019-01194-6"
-description: "10.1007/s00355-019-01194-6"
+  - "Stéphane Gonzalez"
+  - "Annick Laruelle"
+  - "Philippe Solal"
+lang: "en"
+categories:
+  - "Voting"
+  - "Social Choice"
+description-meta: "How should a voting rule compare a candidate who divides voters with one about whom everyone is neutral?"
+keywords:
+  - "Approval voting"
+  - "Disapproval voting"
+  - "Neutral evaluations"
+  - "Voting rules"
+abstract: >-
+  A voter can approve a candidate, oppose the candidate or stay neutral. This third option raises a dilemma. One candidate elicits only neutral evaluations, while another attracts both supporters and opponents. Which candidate should the rule select? The paper identifies a broad family of voting rules satisfying common requirements and shows that the way a rule settles this dilemma determines its behaviour throughout the domain. This yields comparable axiomatic characterizations of four voting rules.
+citation:
+  type: "article-journal"
+  issued: "2019"
+  abstract-url: "https://stephanegonzalez.eu/publications/2019-approval-disapproval.html"
+  container-title: "Social Choice and Welfare"
+  volume: "53"
+  issue: "3"
+  page: "497-517"
+  doi: "10.1007/s00355-019-01194-6"
+google-scholar: true
 ---
-*Social Choice and Welfare* (published).
+
+[Published article](https://doi.org/10.1007/s00355-019-01194-6)
+
+**Keywords** · Approval voting · Disapproval voting · Neutral evaluations · Voting rules
+
+## Related papers
+
+- [Approval voting without ballot restrictions](2021-approval-voting.qmd)
+- [Approval Voting with Fixed Electorates, Fixed Agendas and No Ballot Assumptions](../working-papers/approval-voting-fixed-electorates.qmd)
+
+[← All research](../research.qmd)

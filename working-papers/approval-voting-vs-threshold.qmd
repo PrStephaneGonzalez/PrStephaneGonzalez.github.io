@@ -1,15 +1,37 @@
 ---
 title: "Approval voting versus proportional threshold methods: so far and yet so near"
+subtitle: "Working paper · HAL halshs-03858356 (2022)"
 author:
-  - Susumu Cato
-  - Stéphane Gonzalez
-  - Eric Rémila
-  - Philippe Solal
-date: 2025-01-01
-categories: [Voting, Social Choice]
-params:
-  venue: "Working paper"
-  status: "working paper"
+  - "Susumu Cato"
+  - "Stéphane Gonzalez"
+  - "Eric Rémila"
+  - "Philippe Solal"
+lang: "en"
+categories:
+  - "Voting"
+  - "Social Choice"
+description-meta: "How do the axioms for selecting the most approved candidates compare with those for certifying every option above a threshold?"
+keywords:
+  - "Approval voting"
+  - "Certification"
+  - "Proportional thresholds"
+  - "Consistency"
+abstract: >-
+  Approval voting selects the options with the most support. A certification procedure instead asks whether each option meets an approval threshold. Starting from the same binary evaluations, these procedures can return different sets of options. The paper characterizes proportional threshold methods through consistency conditions that connect decisions across populations and opinion profiles. It then identifies a closely related characterization of approval voting, isolating the differences between selecting winners and certifying options.
+citation:
+  type: "manuscript"
+  issued: "2022"
+  abstract-url: "https://stephanegonzalez.eu/working-papers/approval-voting-vs-threshold.html"
+google-scholar: true
 ---
 
-*Working paper* (working paper).
+[HAL](https://shs.hal.science/halshs-03858356)
+
+**Keywords** · Approval voting · Certification · Proportional thresholds · Consistency
+
+## Related papers
+
+- [An axiomatic characterization of the proportional threshold methods: A geometric approach](../publications/2026-proportional-threshold-methods.qmd)
+- [Approval voting without ballot restrictions](../publications/2021-approval-voting.qmd)
+
+[← All research](../research.qmd)

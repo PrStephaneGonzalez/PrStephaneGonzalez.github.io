@@ -1,15 +1,41 @@
 ---
 title: "Approval voting without ballot restrictions"
+subtitle: "Theoretical Economics 16(3), 759–775 (2021)"
 author:
-  - Federica Ceron
-  - Stéphane Gonzalez
-date: 2021-07-01
-categories: [Voting, Social Choice]
-params:
-  venue: "[Theoretical Economics](https://doi.org/10.3982/TE4087)"
-  status: "published"
-doi: "10.3982/TE4087"
-url: "https://doi.org/10.3982/TE4087"
-description: "10.3982/TE4087"
+  - "Federica Ceron"
+  - "Stéphane Gonzalez"
+lang: "en"
+categories:
+  - "Voting"
+  - "Social Choice"
+description-meta: "Which axioms lead to approval voting when voters’ ballots can take any form? A characterization through endorsement rules, consistency and unbiasedness."
+keywords:
+  - "Approval voting"
+  - "Ballot restrictions"
+  - "Endorsement rules"
+  - "Axiomatic social choice"
+abstract: >-
+  We axiomatically study voting rules without making any assumption on the ballots that voters are allowed to cast. In this setting, we characterize the family of “endorsement rules,” which includes approval voting and the plurality rule, via the imposition of three normative conditions. The first condition is the well known social-theoretic principle of consistency; the second one, unbiasedness, roughly requires social outcomes not to be biased toward particular candidates or voters; the last one, dubbed no single voter overrides, demands that the addition of a voter to an electorate cannot radically change the social outcome. Building on this result, we provide the first axiomatic characterization of approval voting without the approval balloting assumption. The informational basis of approval voting as well as its aggregative rationale are jointly derived from a set of conditions that can be defined on most of the ballot spaces studied in the literature.
+citation:
+  type: "article-journal"
+  issued: "2021"
+  abstract-url: "https://stephanegonzalez.eu/publications/2021-approval-voting.html"
+  container-title: "Theoretical Economics"
+  volume: "16"
+  issue: "3"
+  page: "759-775"
+  doi: "10.3982/TE4087"
+google-scholar: true
 ---
-*Theoretical Economics* (published).
+
+[Published article](https://doi.org/10.3982/TE4087) · [Full text (PDF)](https://www.econstor.eu/bitstream/10419/253518/1/4087-31434-1-PB.pdf)
+
+**Keywords** · Approval voting · Ballot restrictions · Endorsement rules · Axiomatic social choice
+
+## Related papers
+
+- [Approval Voting with Fixed Electorates, Fixed Agendas and No Ballot Assumptions](../working-papers/approval-voting-fixed-electorates.qmd)
+- [An axiomatic characterization of the proportional threshold methods: A geometric approach](2026-proportional-threshold-methods.qmd)
+- [Dilemma with approval and disapproval votes](2019-approval-disapproval.qmd)
+
+[← All research](../research.qmd)

@@ -1,16 +1,40 @@
 ---
 title: "Autonomous coalitions"
+subtitle: "Annals of Operations Research 235(1), 301–317 (2015)"
 author:
-  - Stéphane Gonzalez
-  - Michel Grabisch
-date: 2015-12-01
-categories: [Game Theory, Cooperative Games]
-params:
-  venue: "[Annals of Operations Research](https://doi.org/10.1007/s10479-015-1951-0)"
-  status: "published"
-doi: "10.1007/s10479-015-1951-0"
-url: "https://doi.org/10.1007/s10479-015-1951-0"
-description: "10.1007/s10479-015-1951-0"
+  - "Stéphane Gonzalez"
+  - "Michel Grabisch"
+lang: "en"
+categories:
+  - "Game Theory"
+  - "Cooperative Games"
+description-meta: "Which groups can organize production efficiently when cooperation need not end in a single grand coalition?"
+keywords:
+  - "Autonomous coalitions"
+  - "Balanced collections"
+  - "Transferable utility"
+  - "Coalition formation"
+abstract: >-
+  Players may partition into groups or divide their time across several coalitions. In the latter case the weights of a balanced collection describe how much time each coalition operates. Which collections maximize the total worth produced? The key is to identify autonomous coalitions. Every payoff vector in the d-core assigns such a group exactly its worth. The paper uses this property to characterize maximizing collections and to explain the role of these coalitions in efficient cooperation.
+citation:
+  type: "article-journal"
+  issued: "2015"
+  abstract-url: "https://stephanegonzalez.eu/publications/2015-autonomous-coalitions.html"
+  container-title: "Annals of Operations Research"
+  volume: "235"
+  issue: "1"
+  page: "301-317"
+  doi: "10.1007/s10479-015-1951-0"
+google-scholar: true
 ---
-*Annals of Operations Research* (published).
 
+[Published article](https://doi.org/10.1007/s10479-015-1951-0)
+
+**Keywords** · Autonomous coalitions · Balanced collections · Transferable utility · Coalition formation
+
+## Related papers
+
+- [Multicoalitional solutions](2016-multicoalitional-solutions.qmd)
+- [Preserving coalitional rationality for non-balanced games](2015-preserving-coalitional-rationality.qmd)
+
+[← All research](../research.qmd)
